@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "FocusGuard: Site Blocker & Focus Timer",
+  "version": "1.0.0",
+  "description": "Block distracting sites and run focus sessions.",
+  "action": {
+    "default_title": "FocusGuard",
+    "default_popup": "popup/popup.html"
+  },
+  "options_page": "options/options.html",
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "permissions": ["storage", "alarms", "notifications", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "icons": {
+    "16": "assets/icon.svg",
+    "48": "assets/icon.svg",
+    "128": "assets/icon.svg"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
+

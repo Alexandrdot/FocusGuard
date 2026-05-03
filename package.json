@@ -1,0 +1,11 @@
+{
+  "name": "focusguard-extension",
+  "private": true,
+  "version": "1.0.0",
+  "description": "FocusGuard Chrome extension (MV3): site blocker + focus timer with upgrade flow.",
+  "type": "module",
+  "scripts": {
+    "zip": "node scripts/zip.mjs"
+  }
+}
+

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FocusGuard</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <img class="logo" src="../assets/icon.svg" alt="" />
+        <div>
+          <div class="name">FocusGuard</div>
+          <div class="sub" id="subTitle">Фокус и блокировка сайтов</div>
+        </div>
+      </div>
+      <a class="link" id="openOptions" href="#">Options</a>
+    </header>
+
+    <main class="card">
+      <section class="status">
+        <div class="pill" id="pill">OFF</div>
+        <div class="time" id="timeLeft">—</div>
+        <div class="muted" id="statusText">Фокус-сессия не запущена</div>
+      </section>
+
+      <section class="row">
+        <label class="field">
+          <span>Минут</span>
+          <input id="minutes" type="number" min="1" max="240" step="1" />
+        </label>
+        <button class="btn primary" id="start">Старт</button>
+      </section>
+
+      <section class="row">
+        <button class="btn" id="pause">Пауза</button>
+        <button class="btn" id="resume">Продолжить</button>
+        <button class="btn danger" id="stop">Стоп</button>
+      </section>
+
+      <hr />
+
+      <section class="quick">
+        <div class="muted">Быстро добавить текущий сайт в блок‑лист:</div>
+        <button class="btn" id="blockThis">Заблокировать текущий домен</button>
+      </section>
+
+      <section class="upgrade" id="upgradeBox">
+        <div class="upgradeTitle">Премиум</div>
+        <div class="muted">
+          Разблокируй расширенные лимиты (шаблон). Нажми “Upgrade” и подключи оплату на своем сайте.
+        </div>
+        <div class="row">
+          <button class="btn primary" id="upgrade">Upgrade</button>
+          <button class="btn" id="enterKey">Ввести ключ</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
+

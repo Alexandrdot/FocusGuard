@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FocusGuard — Options</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="heroInner">
+        <img class="logo" src="../assets/icon.svg" alt="" />
+        <div>
+          <div class="title">FocusGuard</div>
+          <div class="subtitle">Настройки блокировки сайтов и фокус‑таймера</div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <h2>Фокус‑таймер</h2>
+        <div class="row">
+          <label class="field">
+            <span>Минут по умолчанию</span>
+            <input id="focusMinutes" type="number" min="1" max="240" step="1" />
+          </label>
+          <button class="btn primary" id="saveTimer">Сохранить</button>
+        </div>
+        <p class="hint">Фокус активируется из popup. Пока фокус включен — сайты из списка блокируются.</p>
+      </section>
+
+      <section class="panel">
+        <h2>Сайты для блокировки</h2>
+        <div class="row">
+          <input id="newHost" placeholder="example.com или https://example.com" />
+          <button class="btn primary" id="addHost">Добавить</button>
+        </div>
+        <div class="list" id="hostsList"></div>
+        <div class="row">
+          <button class="btn" id="resetDefaults">Сбросить к дефолтам</button>
+        </div>
+      </section>
+
+      <section class="panel premium" id="premiumPanel">
+        <h2>Премиум (монетизация)</h2>
+        <p class="hint">
+          Это шаблон: продавай ключ на своём сайте (Stripe/Gumroad), а тут пользователь вводит его для
+          разблокировки расширенных лимитов.
+        </p>
+        <div class="row">
+          <input id="licenseKey" placeholder="FG-XXXX-XXXX-XXXX" />
+          <button class="btn primary" id="activate">Активировать</button>
+        </div>
+        <div class="row">
+          <button class="btn" id="deactivate">Деактивировать</button>
+          <button class="btn" id="openUpgrade">Открыть страницу покупки</button>
+        </div>
+        <div class="note" id="premiumStatus"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Данные</h2>
+        <div class="row">
+          <button class="btn danger" id="wipeAll">Очистить всё (storage)</button>
+        </div>
+        <p class="hint">Полезно для тестов перед публикацией.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="hint">
+        Privacy Policy: см. <code>docs/PRIVACY_POLICY.md</code> (нужно для публикации в Chrome Web Store).
+      </div>
+    </footer>
+
+    <script type="module" src="options.js"></script>
+  </body>
+</html>
+

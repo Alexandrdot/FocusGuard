@@ -1,0 +1,154 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  width: 360px;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  padding: 12px;
+  background: radial-gradient(800px 500px at 0% 0%, rgba(79, 70, 229, 0.18), transparent 55%),
+    radial-gradient(700px 500px at 100% 20%, rgba(6, 182, 212, 0.18), transparent 55%);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.brand {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.logo {
+  width: 34px;
+  height: 34px;
+}
+
+.name {
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.sub {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.link {
+  font-size: 12px;
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.card {
+  border: 1px solid rgba(120, 120, 120, 0.25);
+  border-radius: 16px;
+  background: rgba(20, 20, 20, 0.06);
+  backdrop-filter: blur(8px);
+  padding: 12px;
+}
+
+.status {
+  text-align: center;
+  padding: 8px 6px 10px;
+}
+
+.pill {
+  display: inline-block;
+  font-weight: 800;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(120, 120, 120, 0.35);
+}
+
+.pill.on {
+  background: rgba(34, 197, 94, 0.18);
+  border-color: rgba(34, 197, 94, 0.45);
+}
+
+.pill.pause {
+  background: rgba(245, 158, 11, 0.18);
+  border-color: rgba(245, 158, 11, 0.45);
+}
+
+.time {
+  font-size: 34px;
+  font-weight: 900;
+  margin-top: 6px;
+}
+
+.muted {
+  font-size: 12px;
+  opacity: 0.78;
+  line-height: 1.3;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+}
+
+input {
+  height: 36px;
+  border-radius: 12px;
+  border: 1px solid rgba(120, 120, 120, 0.35);
+  padding: 0 10px;
+  background: rgba(120, 120, 120, 0.12);
+  color: inherit;
+}
+
+.btn {
+  height: 36px;
+  border-radius: 12px;
+  border: 1px solid rgba(120, 120, 120, 0.35);
+  background: rgba(120, 120, 120, 0.12);
+  color: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0 12px;
+}
+
+.btn.primary {
+  background: #4f46e5;
+  border-color: rgba(79, 70, 229, 0.8);
+  color: white;
+}
+
+.btn.danger {
+  background: rgba(239, 68, 68, 0.16);
+  border-color: rgba(239, 68, 68, 0.4);
+}
+
+hr {
+  border: none;
+  border-top: 1px solid rgba(120, 120, 120, 0.25);
+  margin: 12px 0;
+}
+
+.upgrade {
+  border-radius: 14px;
+  border: 1px solid rgba(120, 120, 120, 0.25);
+  padding: 10px;
+  background: rgba(79, 70, 229, 0.07);
+}
+
+.upgradeTitle {
+  font-weight: 900;
+  margin-bottom: 4px;
+}
+
